@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Студенттік ақпараттық сайт</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* Общие стили */
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background: #f0f4f8;
+    color: #333;
+}
+header {
+    background: #4CAF50;
+    color: white;
+    padding: 20px 10px;
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    background: #3e8e41;
+    padding: 10px 0;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+nav a:hover {
+    color: #ffd700;
+}
+
+/* Секции */
+section {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Заголовки секций */
+h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    position: relative;
+}
+h2::before {
+    content: '';
+    position: absolute;
+    left: -10px;
+    top: 0;
+    width: 5px;
+    height: 100%;
+    background: #4CAF50;
+    border-radius: 2px;
+}
+
+/* Карточки */
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* Подзаголовки карточек */
+.card h3 {
+    margin-top: 0;
+    color: #2e7d32;
+}
+
+/* Списки */
+ul {
+    padding-left: 20px;
+}
+
+/* Футер */
+footer {
+    background: #3e8e41;
+    color: white;
+    text-align: center;
+    padding: 15px 10px;
+    margin-top: 40px;
+}
+</style>
+</head>
+<body>
+
+<header>Студенттік ақпараттық сайт</header>
+<nav>
+    <a href="#featured">Таңдаулы</a>
+    <a href="#knowledge">Таным</a>
+    <a href="#ads">Жарнама</a>
+</nav>
+
+<!-- ======= Таңдаулы ======= -->
+<section id="featured">
+<h2>1) ТАҢДАУЛЫ РУБРИКАСЫ</h2>
+
+<div class="card">
+<h3>Қызық факт: «Адам миы күніне 60 000 ой тудырады»</h3>
+<p>Адам миы таңертең оянған сәттен бастап бір секунд та тоқтамайды. Орта есеппен бір күнде 50–60 мың ой пайда болады. Көп бөлігі автоматты, адам байқамайды. Сондықтан миға тынығу үшін ұйқы, таза ауа, демалыс қажет.</p>
+</div>
+
+<div class="card">
+<h3>Аптаның таңдаулы материалы: «Pomodoro — назарды шоғырландырудың ең тиімді әдісі»</h3>
+<p>Pomodoro — 25 минут тек бір тапсырмамен, 5 минут демалу принципі.</p>
+<ul>
+<li>Миға шамадан тыс жүктеме түсірмейді;</li>
+<li>Оқуды жеңілдетеді;</li>
+<li>Мотивацияны жоғалтпай жалғастыруға көмектеседі.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Тұлға: «Абай – ұлттық ойлау жүйесін жаңартқан кемеңгер»</h3>
+<p>Абайдың шығармалары философиялық бағыттағы рухани бағдар ретінде қабылданады. 37-қара сөзінде: «Бақпен асқан патшадан, мимен асқан қара артық» — деп білім мен еңбекке жүгінуді насихаттайды.</p>
+</div>
+</section>
+
+<!-- ======= Таным ======= -->
+<section id="knowledge">
+<h2>2) ТАНЫМ РУБРИКАСЫ</h2>
+
+<div class="card">
+<h3>Танымдық ақпарат: «Жарық жылдамдығы — 300 000 км/с»</h3>
+<p>Жарық секундына 300 мың км жүреді. Бір секунд ішінде Жерді 7 рет айналып шыға алады.</p>
+</div>
+
+<div class="card">
+<h3>Миф және шындық: «Адамдар мидың тек 10%-ын қолданады»</h3>
+<p>Ғылым бойынша адам миы толық жұмыс істейді. Әр аймақ әр түрлі уақытта белсенді болады.</p>
+</div>
+
+<div class="card">
+<h3>Қысқа ғылыми түсініктеме: «Күнделікті 5 минут жазу — есте сақтауды жақсартады»</h3>
+<ul>
+<li>Есте сақтауды күшейтеді</li>
+<li>Ойды реттейді</li>
+<li>Күйзелісті азайтады</li>
+<li>Сөйлеу қабілетін дамытады</li>
+</ul>
+</div>
+</section>
+
+<!-- ======= Жарнама ======= -->
+<section id="ads">
+<h2>3) ЖАРНАМА РУБРИКАСЫ</h2>
+
+<div class="card">
+<h3>Онлайн оқу платформасы: «BilimLand»</h3>
+<p>Видео сабақтар, анимациялар, тесттер, жаттығулар — бәрі бір жерде.</p>
+</div>
+
+<div class="card">
+<h3>Пайдалы қосымша: «Notion»</h3>
+<p>Жоспар, конспект, файл — бәрін бір жерде сақтау үшін.</p>
+</div>
+
+<div class="card">
+<h3>Кітап: «Стивен Кови — Өте тиімді адамдардың 7 дағдысы»</h3>
+<p>Өзін-өзі дамытуға арналған бестселлер: мақсат қою, уақытты басқару, тәртіп.</p>
+</div>
+
+<div class="card">
+<h3>Оқу орталығы: «EduPoint»</h3>
+<p>Мектеп бағдарламасы мен ҰБТ-ға дайындық. Онлайн/офлайн сабақтар, сынақ тесттері, ментор.</p>
+</div>
+</section>
+
+<footer>
+&copy; 2025 Студенттік ақпараттық сайт
+</footer>
+
+</body>
+</html>
